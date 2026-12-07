@@ -1,0 +1,10 @@
+__pycache__/
+pki/
+logs/
+reports/
+
+run/
+RUN_SCREENSHOTS.bat
+screenshots/
+*.pdf
+*.png
